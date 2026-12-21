@@ -1,5 +1,7 @@
 # 学习目标管理台 · 使用说明
 
+[![License: MITNC-1.0](https://img.shields.io/badge/License-MITNC--1.0-red.svg)](https://github.com/the-shop/mitnc/blob/main/LICENSE)
+
 > 单文件 HTML 工作台，管理「有终点、有总量」的学习目标（如刷完 300 题、背完 1500 词），非无限期习惯打卡。数据存 WorkBuddy 资料库，在线存储 + 双向同步。
 
 ## 在线访问
